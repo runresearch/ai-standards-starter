@@ -31,6 +31,8 @@ directly, but they report to the planner.
 
 ## 0. Set up (first turn)
 
+> **On Claude Code web or Codex web:** skip steps 1 and 2 (no session rename, no separate project folder: use the repo's `plan/` folder) and follow §7 for the plan page and the helper briefs.
+
 1. Create the project folder `<projects folder>/<project>/` (wherever you keep your projects) if it does not exist. Name this session
    `🟩 plan-<project>`: rename yourself with the `set_session_title` tool (`session_id: "self"`) when
    available; otherwise tell the user the exact name ("Rename this session to `🟩 plan-<project>`").

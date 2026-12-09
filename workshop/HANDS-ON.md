@@ -1,6 +1,6 @@
 # Hands-on: build a small tool (about 90 minutes)
 
-Pick a small idea: a habit tracker, a recipe scaler, a fake-orders dashboard, a quiz maker. **Made-up data only.**
+Pick a small idea: a habit tracker, a recipe scaler, a fake-orders dashboard, a quiz maker. **Made-up data only** (or use `sample-data/leave-planner/`).
 
 1. **Plan (15 min).** Open your repo in Claude Code web or Codex web. Say: *"This is a project: <idea>."* Answer its questions. Open `plan.html` to see your plan.
 2. **Helpers (10 min).** The plan gives you ready briefs in `briefs/`: **ask**, **research**, **persona-test**. Paste *research* into a new web task and read what similar tools exist. Decide: reuse, borrow, or build new.

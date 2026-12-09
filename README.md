@@ -15,6 +15,7 @@ Use it with **Claude Code on the web** or **ChatGPT Codex on the web**.
 | `skills/reviewer/` | Reviews each build against the spec before you accept it. |
 | `skills/architecture-diagram/` | Draws a clear architecture page. |
 | `standards/` | Look and feel (`DESIGN.md`), how we build (`APP-PRINCIPLES.md`), what every app needs (`APP-REQUIREMENTS.md`), spec template. |
+| `sample-data/` | Made-up CSVs (a leave planner) to try the skills on. |
 | `safe-data.md` | The data rules for this workshop. |
 | `workshop/` | The hands-on exercise. |
 
